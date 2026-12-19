@@ -538,13 +538,14 @@ def main() -> None:
                 title="Top 10 Day-1 Features by Information Value (Train 2012–2016)",
             )
             fig_iv.update_traces(textposition="outside")
+            fig_iv.update_yaxes(categoryorder="total ascending")
             fig_iv.update_layout(
                 xaxis_title="Information Value (IV)",
                 yaxis_title="",
                 xaxis=dict(range=[0, top10_iv["iv"].max() * 1.18]),
                 legend_title="Feature Type",
                 height=440,
-                margin=dict(t=60, b=30, l=20, r=30),
+                margin=dict(t=60, b=40, l=20, r=30),
             )
             st.plotly_chart(fig_iv, width="stretch")
 
@@ -573,9 +574,16 @@ def main() -> None:
             fig_cmp.update_traces(textposition="outside")
             fig_cmp.update_layout(
                 yaxis=dict(range=[0, 0.82]),
-                legend=dict(orientation="h", yanchor="bottom", y=1.02, x=0.0),
+                legend=dict(
+                    orientation="h",
+                    yanchor="top",
+                    y=-0.2,
+                    xanchor="center",
+                    x=0.5,
+                    title_text="",
+                ),
                 height=440,
-                margin=dict(t=60, b=30, l=30, r=20),
+                margin=dict(t=55, b=75, l=30, r=20),
             )
             st.plotly_chart(fig_cmp, width="stretch")
 
