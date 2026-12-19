@@ -1,0 +1,24 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Raw & intermediate large data artifacts (exceed GitHub 100 MB limit; regenerated via Phase 1/2)
+data/raw/
+data/processed/
+data/oot_with_pd.parquet
+*.duckdb
+*.duckdb.wal
+
+# Keep dashboard-ready OOT results (5.6 MB) tracked for Streamlit Cloud deployment
+!data/oot_ecl_results.parquet
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
