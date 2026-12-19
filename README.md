@@ -31,9 +31,3 @@ streamlit run app.py
 ```
 
 *(To regenerate the full DuckDB & Parquet pipeline from scratch, place `accepted_2007_to_2018Q4.csv` in `data/raw/` and run `src/01_run_phase1.py`, `src/02_run_phase2.py`, and `src/03_run_phase3_ecl.py`.)*
-
-## Deploy Live (Access on Any Phone or Laptop)
-
-1. Push this repository to GitHub.
-2. Go to [share.streamlit.io](https://share.streamlit.io/), sign in with GitHub, click **Create app**, select this repo (`main` branch, `app.py`), and click **Deploy**.
-3. Open the generated `https://*.streamlit.app` URL from any mobile phone or laptop browser.
